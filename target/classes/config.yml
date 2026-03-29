@@ -1,0 +1,31 @@
+# Simple Admin Manager — comportamento técnico
+# Textos da interface: plugins/SimpleAdminManager/locales/ (pt_br, en, es)
+# Idioma padrão para broadcast/console: pt_BR | en | es
+
+default-locale: pt_BR
+
+gui-click-cooldown-ms: 500
+
+sounds:
+  gui-success:
+    sound: ENTITY_PLAYER_LEVEL_UP
+    volume: 0.45
+    pitch: 1.15
+  gui-error:
+    sound: ENTITY_VILLAGER_NO
+    volume: 0.55
+    pitch: 0.85
+
+menu-open-sound: ENTITY_EXPERIENCE_ORB_PICKUP
+menu-open-sound-volume: 0.35
+menu-open-sound-pitch: 1.0
+
+menu-open-title-enabled: true
+menu-title-fade-in: 5
+menu-title-stay: 25
+menu-title-fade-out: 10
+
+warn-title-enabled: true
+warn-title-fade-in: 5
+warn-title-stay: 50
+warn-title-fade-out: 10

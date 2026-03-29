@@ -1,0 +1,47 @@
+name: SimpleAdminManager
+main: com.simpleadminmanager.SimpleAdminManager
+version: '1.0'
+api-version: '1.21'
+description: Ferramenta simples de administração via GUI para facilitar a vida do operador.
+author: SimpleAdminManager
+
+commands:
+  simpleadmin:
+    description: Abre o menu principal de administração.
+    aliases: [sam, admin]
+    permission: simpleadmin.use
+    usage: /<command>
+
+permissions:
+  simpleadmin.use:
+    description: Abre o menu e a lista de jogadores.
+    default: op
+  simpleadmin.kick:
+    description: Usar kick pelo menu.
+    default: op
+  simpleadmin.ban:
+    description: Usar ban pelo menu.
+    default: op
+  simpleadmin.mute:
+    description: Usar mute pelo menu.
+    default: op
+  simpleadmin.warn:
+    description: Usar warn pelo menu.
+    default: op
+  simpleadmin.teleport:
+    description: Teleportar até/trazer jogador pelo menu.
+    default: op
+  simpleadmin.inventory:
+    description: Ver inventário e Ender Chest (somente leitura).
+    default: op
+  simpleadmin.*:
+    description: Todas as permissões do Simple Admin Manager.
+    default: op
+    children:
+      simpleadmin.use: true
+      simpleadmin.kick: true
+      simpleadmin.ban: true
+      simpleadmin.mute: true
+      simpleadmin.warn: true
+      simpleadmin.teleport: true
+      simpleadmin.inventory: true

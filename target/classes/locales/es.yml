@@ -1,0 +1,212 @@
+# Español — Simple Admin Manager
+
+chat:
+  cancel-triggers:
+    - cancelar
+    - c
+    - cancel
+
+prefix: '&8[&bSimpleAdmin&8] &r'
+
+messages:
+  no-permission: '&cNo tienes permiso para usar este menú.'
+  no-permission-action: '&cNo tienes permiso para esta acción.'
+  only-players: '&cSolo los jugadores pueden usar este comando.'
+  player-offline: '&cEse jugador ya no está en línea.'
+  cannot-punish-self: '&cNo puedes aplicarte esta sanción a ti mismo.'
+  target-is-you-info: '&eAcción aplicada a ti mismo.'
+  page-info: '&7Página &f{current} &7de &f{total}'
+  kick-applied-admin: '&aKick aplicado. &7Objetivo: &f{player}&7 | Motivo: &f{reason}'
+  ban-applied-admin: '&aBan aplicado. &7Objetivo: &f{player}&7 | Duración: &f{duration}&7 | Motivo: &f{reason}'
+  mute-applied-admin: '&aMute aplicado. &7Objetivo: &f{player}&7 | Hasta: &f{until}&7 | Motivo: &f{reason}'
+  mute-applied-admin-permanent: '&aMute permanente aplicado. &7Objetivo: &f{player}&7 | Motivo: &f{reason}'
+  warn-applied-admin: '&aAdvertencia enviada. &7Objetivo: &f{player}&7 | Motivo: &f{reason}'
+  unmute-applied-admin: '&aMute quitado a &f{player}&a.'
+  unmute-not-muted: '&eEste jugador no está silenciado.'
+  unban-applied-admin: '&aBan quitado a &f{player}&a.'
+  unban-not-banned: '&eEste jugador no está baneado.'
+  kick-broadcast: '&c{player} &7fue expulsado por &f{admin}&7: &f{reason}'
+  mute-chat-blocked-hint: '&cNo puedes escribir en el chat &8| &7Duración: &f{duration} &8| &7Motivo: &f{reason}'
+  tp-to-success: '&aTeletransportado a &f{player}&a.'
+  tp-here-success: '&a{player} &7fue traído hasta ti.'
+  chat-input-prompt-kick: '&7Escribe el &fmotivo del kick &7en el chat. Escribe &ccancelar &7(o la palabra de tu idioma) para abortar.'
+  chat-input-prompt-ban: '&7Escribe el &fmotivo del ban &7en el chat. Escribe &ccancelar &7(o la palabra de tu idioma) para abortar.'
+  chat-input-prompt-mute: '&7Escribe el &fmotivo del mute &7en el chat. Escribe &ccancelar &7(o la palabra de tu idioma) para abortar.'
+  chat-input-prompt-warn: '&7Escribe el &fmotivo de la advertencia &7en el chat. Escribe &ccancelar &7(o la palabra de tu idioma) para abortar.'
+  chat-input-cancelled: '&7Entrada cancelada.'
+  chat-input-timeout: '&cTiempo agotado. Acción cancelada.'
+  error-generic: '&cNo se pudo completar la acción.'
+
+target-kick-screen-fallback: '&cExpulsado.\n&7{reason}'
+target-ban-screen-fallback: '&cBaneado.\n&7{reason}'
+
+gui-titles:
+  player-list: '&8En línea &f{online}&7/&f{max} &8— &7Jugadores'
+  player-actions: '&8Acciones: &f{player}'
+  kick-reasons: '&8Kick: &f{player}'
+  ban-duration: '&8Ban: duración — &f{player}'
+  ban-reasons: '&8Ban: motivo — &f{player}'
+  mute-duration: '&8Mute: duración — &f{player}'
+  mute-reasons: '&8Mute: motivo — &f{player}'
+  warn-reasons: '&8Advertencia: &f{player}'
+  view-inventory: '&8Inventario: &f{player}'
+  view-ender: '&8Ender Chest: &f{player}'
+  language-select: '&8Idioma / Language'
+
+menu-open-title: '&bPanel Admin'
+menu-open-subtitle: '&7Gestiona jugadores en línea'
+
+warn-title: '&6Advertencia'
+warn-subtitle: '&f{reason}'
+
+target-notify:
+  mute:
+    - '&cHas sido silenciado en el chat.'
+    - '&7Duración: &f{duration}'
+    - '&7Motivo: &f{reason}'
+    - '&7Staff: &f{admin}'
+  mute-permanent:
+    - '&cHas sido silenciado permanentemente en el chat.'
+    - '&7Motivo: &f{reason}'
+    - '&7Staff: &f{admin}'
+  warn:
+    - '&6&lAVISO'
+    - '&7Motivo: &f{reason}'
+    - '&7Staff: &f{admin}'
+
+target-kick-screen:
+  - '&c&lExpulsado del servidor'
+  - '&7Motivo: &f{reason}'
+  - '&7Staff: &f{admin}'
+
+target-ban-screen:
+  - '&4&lBaneado'
+  - '&7Duración: &f{duration}'
+  - '&7Motivo: &f{reason}'
+  - '&7Staff: &f{admin}'
+
+kick-reasons:
+  - 'Spam en el chat'
+  - 'Lenguaje ofensivo'
+  - 'Grief / destrucción'
+  - 'Abuso de bugs'
+  - 'Publicidad no autorizada'
+
+ban-reasons:
+  - 'Incumplimiento de reglas'
+  - 'Cheats / hacks'
+  - 'Toxicidad grave'
+  - 'Grief intencional'
+
+mute-reasons:
+  - 'Spam'
+  - 'Flood'
+  - 'Ofensas leves'
+  - 'Discusión innecesaria'
+
+warn-reasons:
+  - 'Recuerda leer las reglas'
+  - 'Comportamiento inadecuado'
+  - 'Advertencia verbal'
+
+durations:
+  '30m': '30 minutos'
+  '1h': '1 hora'
+  '6h': '6 horas'
+  '1d': '1 día'
+  '7d': '7 días'
+  '30d': '30 días'
+  perm: 'Permanente'
+
+items:
+  next-page: '&aPágina siguiente'
+  prev-page: '&ePágina anterior'
+  back: '&eVolver'
+  close: '&cCerrar'
+  close-lore: '&7Cierra este menú'
+  locked-action: '&cBloqueado'
+  locked-lore: '&7Sin permiso'
+  custom-reason: '&dMotivo personalizado'
+  custom-reason-lore: '&7Escribirás en el chat'
+  filler-name: ' '
+  player-head-click-hint: '&7Clic para gestionar'
+  player-head-uuid: '&7UUID: &8{uuid}'
+  status-muted-lore: '&cSilenciado &7— restante: &f{remaining}'
+  status-banned-lore: '&4Baneado'
+  player-list-info-name: '&eInformación'
+  player-list-online-lore: '&7Jugadores en línea: &f{online}&7/&f{max}'
+  unmute: '&aQuitar mute'
+  unmute-lore: '&7Tiempo restante: &f{remaining}'
+  unban: '&aDesbanear jugador'
+  unban-lore: '&7Quita el ban de perfil (lista del servidor)'
+  duration-id-lore: '&7ID: &8{id}'
+  reason-item-prefix: '&f'
+  view-inv-back-lore-1: '&7Menú de acciones'
+  view-inv-back-lore-2: '&8Solo lectura'
+  view-ender-back-lore: '&7Menú de acciones'
+  actions-back-lore: '&7Lista de jugadores'
+  language-button-name: '&eIdioma'
+  language-button-lore:
+    - '&7Português, English, Español'
+    - '&8Clic para elegir'
+
+languages:
+  picker-title: '&8Elige idioma'
+  pt_BR:
+    name: '&aPortuguês (BR)'
+    lore:
+      - '&7Interface em português'
+  en:
+    name: '&bEnglish'
+    lore:
+      - '&7English interface'
+  es:
+    name: '&6Español'
+    lore:
+      - '&7Interfaz en español'
+
+actions:
+  kick:
+    name: '&cKick'
+    lore:
+      - '&7Expulsar jugador'
+  ban:
+    name: '&4Ban'
+    lore:
+      - '&7Banear vía lista del servidor'
+  mute:
+    name: '&eMute'
+    lore:
+      - '&7Silenciar en el chat'
+  tp-to:
+    name: '&bTP hasta'
+    lore:
+      - '&7Teletransportarte a {player}'
+  tp-here:
+    name: '&bTP aquí'
+    lore:
+      - '&7Traer hasta ti'
+  view-inv:
+    name: '&6Ver inventario'
+    lore:
+      - '&8Solo lectura'
+  view-ender:
+    name: '&5Ver Ender Chest'
+    lore:
+      - '&8Solo lectura'
+  warn:
+    name: '&eAdvertir'
+    lore:
+      - '&7Enviar advertencia'
+
+locked-hints:
+  kick: '&8Kick'
+  ban: '&8Ban'
+  mute: '&8Mute'
+  tp-to: '&8TP hasta'
+  tp-here: '&8TP aquí'
+  view-inv: '&8Inventario'
+  view-ender: '&8Ender'
+  warn: '&8Advertir'
+  unmute: '&8Quitar mute'
+  unban: '&8Desbanear'
